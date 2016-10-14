@@ -1,0 +1,3 @@
+- riot组件开发标准参考[Riot.js 代码风格指南](https://jiandanxinli.github.io/2016-09-01.html)的一部分。不赞成"将样式放在独立的文件"，理由见[riotComponent的tag文件处理](https://github.com/fsy0718/riot-component/wiki/riotComponent%E7%9A%84tag%E6%96%87%E4%BB%B6%E5%A4%84%E7%90%86)
+- 利用gulp进行前端工程化。强烈推荐[gulp & webpack整合，鱼与熊掌我都要！](http://www.jianshu.com/p/9724c47b406c)这篇文章中gulp的使用
+- 利用rollupjs进行打包的过程，在window系统上，rollup必须安装在项目中，不能安装在项目的上层文件夹中，否则会报错 `[Error: You must specify an output type - valid options are amd, cjs, es6, iife, umd]`
